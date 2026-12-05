@@ -22,7 +22,7 @@ export EVE_FRAME_TOKEN="<API_KEY>"
 python3 eve_look.py frame.jpg
 ```
 
-It needs a server that speaks MCP over HTTP (JSON or SSE replies) and exposes a `get_latest_frame` tool returning an image content block. **The server is not included in this repo.** The script exits with a non-zero status if no image comes back.
+It needs a server that speaks MCP over HTTP (JSON or SSE replies) and exposes a `get_latest_frame` tool returning an image content block. **The server is published separately as [`eve-frame-mcp`](https://github.com/valero73/eve-frame-mcp)** (Windows, read-only, window-only). The script exits with a non-zero status if no image comes back.
 
 ## Not included
 

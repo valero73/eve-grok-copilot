@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Fetch the latest EVE Online frame from a read-only frame server over MCP (HTTP).
 
-The server side (an MCP server exposing a `get_latest_frame` tool that returns
-the most recent screenshot of the game client) is not part of this repo.
+The server side (an MCP server exposing a `get_latest_frame` tool that returns the most
+recent screenshot of the game client) is published separately as valero73/eve-frame-mcp.
 This client only ever calls that one read-only tool. It sends no input to the game.
 
 Usage:
